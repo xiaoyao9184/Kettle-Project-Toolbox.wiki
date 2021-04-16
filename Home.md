@@ -1,20 +1,20 @@
 Welcome to the Kettle-Project-Toolbox wiki!
 
-[QuickStart](./QuickStart.md)
+[QuickStart](QuickStart)
 
-[CI&CD](./CI&CD.md)
+[CI&CD](CI&CD)
 
-[Patch](./Patch.md)
+[Patch](Patch)
 
-[Profile](./Profile.md)
+[Profile](Profile)
 
 
 ## Chinese
 
-[快速开始](./快速开始.md)
+[快速开始](快速开始)
 
-[持续集成&持续交付](./持续集成&持续交付.md)
+[持续集成&持续交付](持续集成&持续交付)
 
-[补丁](./补丁.md)
+[补丁](补丁)
 
-[配置](./配置.md)
+[配置](配置)
